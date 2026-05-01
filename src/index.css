@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: 'Netflix Sans';
+  src: url('https://assets.nflxext.com/ffe/siteui/fonts/netflix-sans/v3/NetflixSans_W_Rg.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Netflix Sans';
+  src: url('https://assets.nflxext.com/ffe/siteui/fonts/netflix-sans/v3/NetflixSans_W_Md.woff2') format('woff2');
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Netflix Sans';
+  src: url('https://assets.nflxext.com/ffe/siteui/fonts/netflix-sans/v3/NetflixSans_W_Bd.woff2') format('woff2');
+  font-weight: 700;
+  font-display: swap;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { background-color: #141414; color: #ffffff; }
+body {
+  font-family: 'Netflix Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: #141414; }
+::-webkit-scrollbar-thumb { background: #424242; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #5a5a5a; }
+.movie-row::-webkit-scrollbar { height: 4px; }
+.movie-row::-webkit-scrollbar-thumb { background: transparent; }
+.movie-row:hover::-webkit-scrollbar-thumb { background: #424242; }
+
+@layer components {
+  .btn-netflix {
+    @apply flex items-center justify-center gap-2 px-6 py-2 rounded font-semibold transition-all duration-200;
+  }
+  .btn-netflix-primary {
+    @apply btn-netflix bg-white text-black hover:bg-white/80;
+  }
+  .btn-netflix-secondary {
+    @apply btn-netflix bg-white/30 text-white hover:bg-white/20 backdrop-blur-sm;
+  }
+  .btn-netflix-danger {
+    @apply btn-netflix bg-netflix-red text-white hover:bg-netflix-darkred;
+  }
+  .glass {
+    @apply bg-black/40 backdrop-blur-md border border-white/10;
+  }
+  .skeleton {
+    @apply animate-pulse bg-netflix-gray/50 rounded;
+  }
+}

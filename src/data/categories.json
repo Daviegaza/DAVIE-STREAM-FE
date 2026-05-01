@@ -1,0 +1,8 @@
+[
+  { "id": "trending", "name": "Trending Now", "slug": "trending" },
+  { "id": "action", "name": "Action & Adventure", "slug": "action" },
+  { "id": "top-rated", "name": "Top Rated", "slug": "top-rated" },
+  { "id": "anime", "name": "Anime", "slug": "anime" },
+  { "id": "drama", "name": "Drama", "slug": "drama" },
+  { "id": "sci-fi", "name": "Sci-Fi", "slug": "sci-fi" }
+]
